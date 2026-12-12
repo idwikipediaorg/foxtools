@@ -1,0 +1,124 @@
+{
+  "reasons": [
+    {
+      "value": "Menyunting secara terus-menerus tentang informasi yang tidak memiliki referensi",
+      "label": "Menyunting tanpa referensi / hoax"
+    },
+    {
+      "value": "Akun yang tampaknya telah disusupi/digunakan oleh orang lain",
+      "label": "Akun yang disusupi / digunakan oleh orang lain"
+    },
+    {
+      "value": "Akun [[Wikipedia:Vandalisme|vandalisme]] semata",
+      "label": "Vandalisme"
+    },
+    {
+      "value": "Melakukan [[Wikipedia:Etikawiki|tindakan yang tidak sopan dan kasar]]",
+      "label": "Tindakan tidak sopan dan kasar"
+    },
+    {
+      "value": "Melakukan perang suntingan: melanggar [[Wikipedia:Tiga kali pengembalian|tiga kali pengembalian]]",
+      "label": "Perang suntingan"
+    },
+    {
+      "value": "Akun [[Wikipedia:Spam|spam]] semata",
+      "label": "Spam / bot spam"
+    },
+    {
+      "value": "Akun yang sengaja melewati filter penyuntingan",
+      "label": "Sengaja melewati filter penyalahgunaan"
+    },
+    {
+      "value": "Akun yang secara jelas tidak beritikad baik untuk membangun sebuah ensiklopedia",
+      "label": "Tidak beritikad baik membangun ensiklopedia"
+    },
+    {
+      "value": "Akun dengan [[Wikipedia:Nama pengguna#Nama pengguna yang dilarang|nama pengguna yang dilarang]]",
+      "label": "Nama pengguna yang dilarang"
+    },
+    {
+      "value": "Akun bot yang beroperasi di luar kendali operatornya",
+      "label": "Bot yang diluar kendali"
+    },
+    {
+      "value": "Pelanggaran keamanan: melakukan [[Wikipedia:Kebijakan keamanan penyuntingan#Pelecehan|pelecehan]]",
+      "label": "Pelecehan"
+    },
+    {
+      "value": "Pelanggaran keamanan: [[Wikipedia:Kebijakan keamanan penyuntingan#Fitnah terhadap pengguna lain|memfitnah pengguna lain]]",
+      "label": "Memfitnah pengguna lain"
+    },
+    {
+      "value": "Pelanggaran keamanan: [[Wikipedia:Kebijakan keamanan penyuntingan#Pembeberan informasi|membeberkan informasi orang lain tanpa persetujuan]]",
+      "label": "Doxxing"
+    },
+    {
+      "value": "Pelanggaran keamanan: melakukan [[Wikipedia:Kebijakan keamanan penyuntingan#Pengancaman|pengancaman]]",
+      "label": "Pengancaman"
+    },
+    {
+      "value": "Pelanggaran keamanan: melakukan [[Wikipedia:Kebijakan keamanan penyuntingan#Penyerangan|penyerangan]]",
+      "label": "Penyerangan"
+    },
+    {
+      "value": "[[Wikipedia:Pengguna siluman#Jenis-jenis akun boneka yang dilarang|Menyalahgunakan beberapa akun]]",
+      "label": "Menyalahgunakan beberapa akun"
+    },
+    {
+      "value": "[[Wikipedia:Pelanggaran hak cipta|Melakukan pelanggaran hak cipta]]",
+      "label": "Melanggar hak cipta"
+    },
+    {
+      "value": "[[Wikipedia:Memberitahukan kontribusi yang dibayar|Tidak memberitahukan kontribusi yang dibayar]]",
+      "label": "Kontribusi bayaran"
+    }
+  ],
+  "durations": [
+    {
+      "value": "1 hour",
+      "label": "1 jam"
+    },
+    {
+      "value": "12 hour",
+      "label": "12 jam"
+    },
+    {
+      "value": "1 day",
+      "label": "1 hari"
+    },
+    {
+      "value": "3 day",
+      "label": "3 hari"
+    },
+    {
+      "value": "1 week",
+      "label": "1 minggu"
+    },
+    {
+      "value": "2 week",
+      "label": "2 minggu"
+    },
+    {
+      "value": "1 month",
+      "label": "1 bulan"
+    },
+    {
+      "value": "3 month",
+      "label": "3 bulan"
+    },
+    {
+      "value": "6 month",
+      "label": "6 bulan"
+    },
+    {
+      "value": "1 year",
+      "label": "1 tahun"
+    },
+    {
+      "value": "infinite",
+      "label": "Tak terbatas"
+    }
+  ],
+  "defaultReason": "Menyunting secara terus-menerus tentang informasi yang tidak memiliki referensi",
+  "defaultDuration": "1 hour"
+}

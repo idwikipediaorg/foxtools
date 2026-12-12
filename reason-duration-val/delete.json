@@ -1,0 +1,346 @@
+{
+  "reasons": {
+    "generalCodes": [
+      {
+        "value": "U1",
+        "label": "U1 – Tulisan ngawur"
+      },
+      {
+        "value": "U2",
+        "label": "U2 – Halaman uji coba"
+      },
+      {
+        "value": "U3",
+        "label": "U3 – Vandalisme"
+      },
+      {
+        "value": "U4",
+        "label": "U4 – Pembuatan ulang dari halaman yang sudah dihapus"
+      },
+      {
+        "value": "U5",
+        "label": "U5 – Halaman yang dibuat oleh pengguna yang diblokir atau yang dilarang"
+      },
+      {
+        "value": "U6",
+        "label": "U6 – Penghapusan teknis"
+      },
+      {
+        "value": "U7",
+        "label": "U7 – Permintaan pembuat halaman atau pengosongan isi halaman"
+      },
+      {
+        "value": "U8",
+        "label": "U8 – Halaman yang tergantung pada halaman yang tak ada atau yang dihapus"
+      },
+      {
+        "value": "U10",
+        "label": "U10 – Serangan atau olokan terhadap subjek atau entitas lain"
+      },
+      {
+        "value": "U11",
+        "label": "U11 – Iklan, promosi murni/terang-terangan atau menyertakan pranala luar dengan tujuan promosi"
+      },
+      {
+        "value": "U12",
+        "label": "U12 – Pelanggaran hak cipta murni/terang-terangan"
+      },
+      {
+        "value": "U13",
+        "label": "U13 – Halaman yang dibuat menggunakan kecerdasan buatan generatif (AI/AI generatif)"
+      }
+    ],
+    "otherCodes": [
+      {
+        "value": "A1",
+        "label": "A1 – Tanpa konteks"
+      },
+      {
+        "value": "A2",
+        "label": "A2 – Artikel berbahasa asing yang tidak diterjemahkan atau diterjemahkan secara buruk"
+      },
+      {
+        "value": "A3",
+        "label": "A3 – Tanpa isi"
+      },
+      {
+        "value": "A5",
+        "label": "A5 – Artikel transwiki"
+      },
+      {
+        "value": "A7",
+        "label": "A7 – Tidak mengindikasikan kepentingan (tokoh, organisasi, situs)"
+      },
+      {
+        "value": "A9",
+        "label": "A9 – Artikel yang tidak mengindikasikan kepentingan (film, acara televisi, dan rekaman musik)"
+      },
+      {
+        "value": "A10",
+        "label": "A10 – Artikel yang tidak dirapikan dalam batas waktu yang telah ditentukan"
+      },
+      {
+        "value": "R2",
+        "label": "R2 – Pengalihan dari ruang nama artikel ke ruang nama lain"
+      },
+      {
+        "value": "R3",
+        "label": "R3 – Pengalihan yang baru dibuat karena kesalahan ketik atau kesalahan penamaan yang tidak disengaja"
+      },
+      {
+        "value": "B1",
+        "label": "B1 – Redundan atau duplikat"
+      },
+      {
+        "value": "B2",
+        "label": "B2 – Rusak atau kosong"
+      },
+      {
+        "value": "B3",
+        "label": "B3 – Lisensi yang tidak sesuai"
+      },
+      {
+        "value": "B4",
+        "label": "B4 – Informasi lisensi kurang (tanpa sumber)"
+      },
+      {
+        "value": "B5",
+        "label": "B5 – Berkas tak bebas yang tak digunakan"
+      },
+      {
+        "value": "B6",
+        "label": "B6 – Tidak memiliki alasan penggunaan tak bebas"
+      },
+      {
+        "value": "B7",
+        "label": "B7 – Klaim penggunaan wajar tidak sah"
+      },
+      {
+        "value": "B8",
+        "label": "B8 – Berkas yang sama persis tersedia di Wikimedia Commons"
+      },
+      {
+        "value": "B9",
+        "label": "B9 – Terang-terangan melanggar hak cipta"
+      },
+      {
+        "value": "B10",
+        "label": "B10 – Berkas media yang tidak berguna"
+      },
+      {
+        "value": "B11",
+        "label": "B11 – Tak ada bukti izin penggunaan"
+      }
+    ],
+    "combinedCodes": [
+      {
+        "value": "U11|U4",
+        "label": "Kombinasi U11 + U4"
+      },
+      {
+        "value": "U11|U5",
+        "label": "Kombinasi U11 + U5"
+      },
+      {
+        "value": "A7|U4",
+        "label": "Kombinasi A7 + U4"
+      },
+      {
+        "value": "A7|U5",
+        "label": "Kombinasi A7 + U5"
+      }
+    ],
+    "generalText": [
+      {
+        "value": "[[WP:KPC#U1|U1]]: Tulisan ngawur",
+        "label": "U1 – Tulisan ngawur"
+      },
+      {
+        "value": "[[WP:KPC#U2|U2]]: Halaman uji coba",
+        "label": "U2 – Halaman uji coba"
+      },
+      {
+        "value": "[[WP:KPC#U3|U3]]: Vandalisme",
+        "label": "U3 – Vandalisme"
+      },
+      {
+        "value": "[[WP:KPC#U4|U4]]: Pembuatan ulang dari halaman yang sudah dihapus",
+        "label": "U4 – Pembuatan ulang dari halaman yang sudah dihapus"
+      },
+      {
+        "value": "[[WP:KPC#U5|U5]]: Halaman yang dibuat oleh pengguna yang diblokir atau yang dilarang",
+        "label": "U5 – Halaman yang dibuat oleh pengguna yang diblokir atau yang dilarang"
+      },
+      {
+        "value": "[[WP:KPC#U6|U6]]: Penghapusan teknis",
+        "label": "U6 – Penghapusan teknis"
+      },
+      {
+        "value": "[[WP:KPC#U7|U7]]: Permintaan pembuat halaman atau pengosongan isi halaman",
+        "label": "U7 – Permintaan pembuat halaman atau pengosongan isi halaman"
+      },
+      {
+        "value": "[[WP:KPC#U8|U8]]: Halaman yang tergantung pada halaman yang tak ada atau yang dihapus",
+        "label": "U8 – Halaman yang tergantung pada halaman yang tak ada atau yang dihapus"
+      },
+      {
+        "value": "[[WP:KPC#U10|U10]]: Serangan atau olokan terhadap subjek atau entitas lain",
+        "label": "U10 – Serangan atau olokan terhadap subjek atau entitas lain"
+      },
+      {
+        "value": "[[WP:KPC#U11|U11]]: Iklan, promosi murni/terang-terangan atau menyertakan pranala luar dengan tujuan promosi",
+        "label": "U11 – Iklan, promosi murni/terang-terangan atau menyertakan pranala luar dengan tujuan promosi"
+      },
+      {
+        "value": "[[WP:KPC#U12|U12]]: Pelanggaran hak cipta murni/terang-terangan",
+        "label": "U12 – Pelanggaran hak cipta murni/terang-terangan"
+      },
+      {
+        "value": "[[WP:KPC#U13|U13]]: Halaman yang dibuat menggunakan kecerdasan buatan generatif (AI/AI generatif)",
+        "label": "U13 – Halaman yang dibuat menggunakan kecerdasan buatan generatif (AI)"
+      }
+    ],
+    "otherText": [
+      {
+        "value": "[[WP:KPC#A1|A1]]: Tanpa konteks",
+        "label": "A1 – Tanpa konteks"
+      },
+      {
+        "value": "[[WP:KPC#A2|A2]]: Artikel berbahasa asing yang tidak diterjemahkan atau diterjemahkan secara buruk",
+        "label": "A2 – Artikel berbahasa asing yang tidak diterjemahkan atau diterjemahkan secara buruk"
+      },
+      {
+        "value": "[[WP:KPC#A3|A3]]: Tanpa isi",
+        "label": "A3 – Tanpa isi"
+      },
+      {
+        "value": "[[WP:KPC#A5|A5]]: Artikel transwiki",
+        "label": "A5 – Artikel transwiki"
+      },
+      {
+        "value": "[[WP:KPC#A7|A7]]: Tidak mengindikasikan kepentingan (tokoh, tempat, organisasi, situs, produk)",
+        "label": "A7 – Tidak mengindikasikan kepentingan (tokoh, organisasi, situs)"
+      },
+      {
+        "value": "[[WP:KPC#A9|A9]]: Artikel yang tidak mengindikasikan kepentingan (film, acara televisi, rekaman musik)",
+        "label": "A9 – Artikel yang tidak mengindikasikan kepentingan (film, acara televisi, rekaman musik)"
+      },
+      {
+        "value": "[[WP:KPC#A10|A10]]: Artikel yang tidak dirapikan dalam batas waktu yang telah ditentukan",
+        "label": "A10 – Artikel yang tidak dirapikan dalam batas waktu yang telah ditentukan"
+      },
+      {
+        "value": "[[WP:KPC#R2|R2]]: Pengalihan dari ruang nama artikel ke ruang nama lain",
+        "label": "R2 – Pengalihan dari ruang nama artikel ke ruang nama lain"
+      },
+      {
+        "value": "[[WP:KPC#R3|R3]]: Pengalihan yang baru dibuat karena kesalahan ketik atau kesalahan penamaan yang tidak disengaja",
+        "label": "R3 – Pengalihan yang baru dibuat karena kesalahan ketik atau kesalahan penamaan yang tidak disengaja"
+      },
+      {
+        "value": "[[WP:KPC#B1|B1]]: Redundan atau duplikat",
+        "label": "B1 – Redundan atau duplikat"
+      },
+      {
+        "value": "[[WP:KPC#B2|B2]]: Rusak atau kosong",
+        "label": "B2 – Rusak atau kosong"
+      },
+      {
+        "value": "[[WP:KPC#B3|B3]]: Lisensi yang tidak sesuai",
+        "label": "B3 – Lisensi yang tidak sesuai"
+      },
+      {
+        "value": "[[WP:KPC#B4|B4]]: Informasi lisensi kurang (tanpa sumber)",
+        "label": "B4 – Informasi lisensi kurang (tanpa sumber)"
+      },
+      {
+        "value": "[[WP:KPC#B5|B5]]: Berkas tak bebas yang tak digunakan",
+        "label": "B5 – Berkas tak bebas yang tak digunakan"
+      },
+      {
+        "value": "[[WP:KPC#B6|B6]]: Tidak memiliki alasan penggunaan tak bebas",
+        "label": "B6 – Tidak memiliki alasan penggunaan tak bebas"
+      },
+      {
+        "value": "[[WP:KPC#B7|B7]]: Klaim penggunaan wajar tidak sah",
+        "label": "B7 – Klaim penggunaan wajar tidak sah"
+      },
+      {
+        "value": "[[WP:KPC#B8|B8]]: Berkas yang sama persis tersedia di Wikimedia Commons",
+        "label": "B8 – Berkas yang sama persis tersedia di Wikimedia Commons"
+      },
+      {
+        "value": "[[WP:KPC#B9|B9]]: Terang-terangan melanggar hak cipta",
+        "label": "B9 – Terang-terangan melanggar hak cipta"
+      },
+      {
+        "value": "[[WP:KPC#B10|B10]]: Berkas media yang tidak berguna",
+        "label": "B10 – Berkas media yang tidak berguna"
+      },
+      {
+        "value": "[[WP:KPC#B11|B11]]: Tak ada bukti izin penggunaan",
+        "label": "B11 – Tak ada bukti izin penggunaan"
+      }
+    ],
+    "combinedText": [
+      {
+        "value": "Lebih dari satu macam alasan: penghapusan cepat kriteria [[WP:KPC#U11|U11]] ([[Wikipedia:Iklan|Iklan]], promosi murni/terang-terangan atau menyertakan [[Wikipedia:Spam|pranala luar]] dengan tujuan promosi) dan [[WP:KPC#U4|U4]] (Pembuatan ulang dari halaman yang sudah dihapus)",
+        "label": "Kombinasi U11 + U4"
+      },
+      {
+        "value": "Lebih dari satu macam alasan: penghapusan cepat kriteria [[WP:KPC#U11|U11]] ([[Wikipedia:Iklan|Iklan]], promosi murni/terang-terangan atau menyertakan [[Wikipedia:Spam|pranala luar]] dengan tujuan promosi) dan [[WP:KPC#U5|U5]] (Halaman yang dibuat oleh pengguna yang diblokir atau yang dilarang)",
+        "label": "Kombinasi U11 + U5"
+      },
+      {
+        "value": "Lebih dari satu macam alasan: penghapusan cepat kriteria [[WP:KPC#A7|A7]] (Artikel yang tidak mengindikasikan kepentingan (tokoh, tempat, organisasi, situs, produk)) dan [[WP:KPC#U4|U4]] (Pembuatan ulang dari halaman yang sudah dihapus)",
+        "label": "Kombinasi A7 + U4"
+      },
+      {
+        "value": "Lebih dari satu macam alasan: penghapusan cepat kriteria [[WP:KPC#A7|A7]] (Artikel yang tidak mengindikasikan kepentingan (tokoh, tempat, organisasi, situs, produk)) dan [[WP:KPC#U5|U5]] (Halaman yang dibuat oleh pengguna yang diblokir atau yang dilarang)",
+        "label": "Kombinasi A7 + U5"
+      }
+    ]
+  },
+  "defaults": {
+    "generalCodes": "U1",
+    "otherCodes": "A1",
+    "combinedCodes": "U11|U4",
+    "generalText": "[[WP:KPC#U1|U1]]: Tulisan ngawur",
+    "otherText": "[[WP:KPC#A1|A1]]: Tanpa konteks",
+    "combinedText": "Lebih dari satu macam alasan: penghapusan cepat kriteria [[WP:KPC#U11|U11]] ([[Wikipedia:Iklan|Iklan]], promosi murni/terang-terangan atau menyertakan [[Wikipedia:Spam|pranala luar]] dengan tujuan promosi) dan [[WP:KPC#U4|U4]] (Pembuatan ulang dari halaman yang sudah dihapus)"
+  },
+  "fullTextByCode": {
+    "U1": "[[WP:KPC#U1|U1]]: Tulisan ngawur",
+    "U2": "[[WP:KPC#U2|U2]]: Halaman uji coba",
+    "U3": "[[WP:KPC#U3|U3]]: Vandalisme",
+    "U4": "[[WP:KPC#U4|U4]]: Pembuatan ulang dari halaman yang sudah dihapus",
+    "U5": "[[WP:KPC#U5|U5]]: Halaman yang dibuat oleh pengguna yang diblokir atau yang dilarang",
+    "U6": "[[WP:KPC#U6|U6]]: Penghapusan teknis",
+    "U7": "[[WP:KPC#U7|U7]]: Permintaan pembuat halaman atau pengosongan isi halaman",
+    "U8": "[[WP:KPC#U8|U8]]: Halaman yang tergantung pada halaman yang tak ada atau yang dihapus",
+    "U10": "[[WP:KPC#U10|U10]]: Serangan atau olokan terhadap subjek atau entitas lain",
+    "U11": "[[WP:KPC#U11|U11]]: Iklan, promosi murni/terang-terangan atau menyertakan pranala luar dengan tujuan promosi",
+    "U12": "[[WP:KPC#U12|U12]]: Pelanggaran hak cipta murni/terang-terangan",
+    "U13": "[[WP:KPC#U13|U13]]: Halaman yang dibuat menggunakan kecerdasan buatan generatif (AI/AI generatif)",
+    "A1": "[[WP:KPC#A1|A1]]: Tanpa konteks",
+    "A2": "[[WP:KPC#A2|A2]]: Artikel berbahasa asing yang tidak diterjemahkan atau diterjemahkan secara buruk",
+    "A3": "[[WP:KPC#A3|A3]]: Tanpa isi",
+    "A5": "[[WP:KPC#A5|A5]]: Artikel transwiki",
+    "A7": "[[WP:KPC#A7|A7]]: Tidak mengindikasikan kepentingan (tokoh, tempat, organisasi, situs, produk)",
+    "A9": "[[WP:KPC#A9|A9]]: Artikel yang tidak mengindikasikan kepentingan (film, acara televisi, rekaman musik)",
+    "A10": "[[WP:KPC#A10|A10]]: Artikel yang tidak dirapikan dalam batas waktu yang telah ditentukan",
+    "R2": "[[WP:KPC#R2|R2]]: Pengalihan dari ruang nama artikel ke ruang nama lain",
+    "R3": "[[WP:KPC#R3|R3]]: Pengalihan yang baru dibuat karena kesalahan ketik atau kesalahan penamaan yang tidak disengaja",
+    "B1": "[[WP:KPC#B1|B1]]: Redundan atau duplikat",
+    "B2": "[[WP:KPC#B2|B2]]: Rusak atau kosong",
+    "B3": "[[WP:KPC#B3|B3]]: Lisensi yang tidak sesuai",
+    "B4": "[[WP:KPC#B4|B4]]: Informasi lisensi kurang (tanpa sumber)",
+    "B5": "[[WP:KPC#B5|B5]]: Berkas tak bebas yang tak digunakan",
+    "B6": "[[WP:KPC#B6|B6]]: Tidak memiliki alasan penggunaan tak bebas",
+    "B7": "[[WP:KPC#B7|B7]]: Klaim penggunaan wajar tidak sah",
+    "B8": "[[WP:KPC#B8|B8]]: Berkas yang sama persis tersedia di Wikimedia Commons",
+    "B9": "[[WP:KPC#B9|B9]]: Terang-terangan melanggar hak cipta",
+    "B10": "[[WP:KPC#B10|B10]]: Berkas media yang tidak berguna",
+    "B11": "[[WP:KPC#B11|B11]]: Tak ada bukti izin penggunaan"
+  }
+}

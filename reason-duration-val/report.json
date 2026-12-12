@@ -1,0 +1,17 @@
+{
+  "types": [
+    {
+      "value": "vandalisme",
+      "label": "WP:IPTV (Vandalisme / spam)"
+    },
+    {
+      "value": "nama",
+      "label": "WP:UAA (Nama pengguna)"
+    },
+    {
+      "value": "siluman",
+      "label": "WP:IPS (Siluman / boneka)"
+    }
+  ],
+  "defaultType": "vandalisme"
+}
