@@ -9,7 +9,7 @@ pemblokiran, dan pengembalian revisi. Versi pada kode utama saat ini adalah
 
 | Berkas lokal | Halaman wiki |
 | --- | --- |
-| `modules/main.js` | `MediaWiki:Gadget-FoxTools-Central.js` |
+| `modules/main.js` | `MediaWiki:Gadget-FoxTools.js` |
 | `modules/block.js` | `MediaWiki:Gadget-FoxTools-Block.js` |
 | `modules/delete.js` | `MediaWiki:Gadget-FoxTools-Delete.js` |
 | `modules/preference.js` | `MediaWiki:Gadget-FoxTools-Preference.js` |
